@@ -1,0 +1,13 @@
+state,location,agency,type,so2,no2,rspm,spm,year,month,day,predicted_pm25,prediction_time
+	Delhi,Connaught Place,CPCB,Industrial,11.8,20.4,50.2,,2026,7,15,29.064112544015142,2026-11-30T23:46:44.544998
+delhi,delhi,cpcb,residential,10.08,35.0,80.0,,2026,7,15,35.03742724849634,2026-12-02T15:12:20.938150
+delhi,delhi,cpcb,residential,10.08,35.0,80.0,,2021,12,2,35.722359490405054,2026-12-02T15:13:18.581934
+Delhi	,Delhi	,-Central Pollution Control Board (CPCB),Residential,10.08,35.0,79.6,,2026,7,15,35.03742724849635,2026-12-02T15:22:04.232066
+Telangana,Hyderabad,-Central Pollution Control Board (CPCB),Residential,8.0,28.0,64.0,,2024,12,3,29.933452700000572,2026-12-02T15:23:27.272078
+Maharashtra,mumbai,-Central Pollution Control Board (CPCB),Residential,12.0,42.0,95.0,,2024,12,4,44.555867656269236,2026-12-02T15:24:40.537311
+karnataka,bengaluru,-Central Pollution Control Board (CPCB),Residential,6.0,25.0,55.0,,2024,12,5,29.218131241114516,2026-12-02T15:25:59.413562
+tamil nadu,chennai,-Central Pollution Control Board (CPCB),Residential,9.0,32.0,70.0,,2024,12,6,31.97761442019435,2026-12-02T15:26:44.291705
+west bengal,gujarat,-Central Pollution Control Board (CPCB),Residential,7.0,30.0,75.0,,2024,12,7,33.62172642449123,2026-12-02T15:27:24.145634
+kerala,kochi,-Central Pollution Control Board (CPCB),Residential,70.0,30.0,80.5,,2024,12,8,43.07415059590006,2026-12-02T15:28:25.587304
+kerala,Kochi,-Central Pollution Control Board (CPCB),Residential,10.5,20.0,50.0,,2015,8,15,28.64448739774643,2026-12-03T20:15:49.706935
+delhi,delhi,-Central Pollution Control Board (CPCB),Residential,10.2,20.3,50.1,,2019,7,16,29.068512010137166,2026-12-03T20:31:03.567444
